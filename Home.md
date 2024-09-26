@@ -20,7 +20,6 @@ Este documento detalla el proceso de desarrollo de la solución, que incluye la 
 * Formular un esquema de direccionamiento IPv4 eficiente, aplicando las técnicas de subneteo para optimizar el uso de direcciones IP en la red.
 * Configurar y simular una topología de red SOHO en Cisco Packet Tracer, asegurando la correcta operación de los servicios de red y la conectividad entre dispositivos.
 * Analizar los resultados obtenidos de la simulación para identificar posibles mejoras en el rendimiento de la red y ajustar la configuración según los requerimientos específicos del proyecto.
-* Documentar el proceso de diseño y configuración de la red en una plataforma colaborativa como GitHub, aplicando las normas IEEE para citación y referencias.
 
 # Miembros del equipo
 
