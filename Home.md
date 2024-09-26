@@ -9,25 +9,36 @@ El propósito de este proyecto es aplicar los conocimientos adquiridos en redes,
 Este documento detalla el proceso de desarrollo de la solución, que incluye la configuración de los elementos de red, la selección de la topología, y la implementación de servicios y protocolos esenciales como el subneteo, el direccionamiento IPv4, y el uso de servicios de red. Además, se incluyen las conclusiones y los desafíos encontrados durante el desarrollo del proyecto, así como recomendaciones para futuras mejoras en la red.
 
 
-Objetivos del proyecto
+# Objetivos
+## Objetivo General:
 
-Miembros del equipo
+* Diseñar y configurar una red SOHO, aplicando los conceptos de subneteo, direccionamiento IPv4, servicios de red y topologías LAN, mediante la simulación en Cisco Packet Tracer.
 
--Configuracion de Red-
-Descripcion de los dispositivos
-Configuración de los Dispositivos y las Redes
-Direcciones IP:
-Configuraciones clave
+## Objetivos Específicos:
 
-Topologias de Red
+* Comparar y evaluar diferentes diseños de redes SOHO y empresariales, destacando las diferencias en servicios, protocolos y equipos involucrados.
+* Formular un esquema de direccionamiento IPv4 eficiente, aplicando las técnicas de subneteo para optimizar el uso de direcciones IP en la red.
+* Configurar y simular una topología de red SOHO en Cisco Packet Tracer, asegurando la correcta operación de los servicios de red y la conectividad entre dispositivos.
+* Analizar los resultados obtenidos de la simulación para identificar posibles mejoras en el rendimiento de la red y ajustar la configuración según los requerimientos específicos del proyecto.
+* Documentar el proceso de diseño y configuración de la red en una plataforma colaborativa como GitHub, aplicando las normas IEEE para citación y referencias.
 
-Arquitecturas y Servicios
+# Miembros del equipo
 
--Desafios y Soluciones-
+# -Configuracion de Red-
+# Descripcion de los dispositivos
+# Configuración de los Dispositivos y las Redes
+# Direcciones IP:
+# Configuraciones clave
 
-Problemas encontrados
-Soluciones implementadas
-Conclusiones
+# Topologias de Red
 
-Referencias
+# Arquitecturas y Servicios
+
+# -Desafios y Soluciones-
+
+# Problemas encontrados
+# Soluciones implementadas
+# Conclusiones
+
+# Referencias
 
