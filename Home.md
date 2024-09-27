@@ -1,6 +1,6 @@
 Laboratorio 1 RCD / Red - Interconexión
 
-**# Introduccion**
+# Introduccion
 
 En este proyecto, se aborda el desafío de diseñar y configurar una red SOHO (Small Office/Home Office) eficiente, con el objetivo de proporcionar conectividad segura y de calidad para una pequeña oficina o un entorno doméstico con necesidades profesionales. Utilizando Cisco Packet Tracer, se ha desarrollado una red que garantiza el acceso seguro a los servicios de internet y la correcta segmentación de los dispositivos conectados mediante subneteo y direccionamiento IPv4.
 
