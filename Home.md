@@ -53,6 +53,18 @@ Este documento detalla el proceso de desarrollo de la solución, que incluye la 
 ## Topologias de Red
 
 ### Arquitecturas y Servicios
+* DHCP
+El servicio DHCP fue implementado para asignar automáticamente direcciones IP a los dispositivos de la red interna. Esta configuración permitió simplificar la administración de la red al evitar la asignación manual de direcciones IP a cada dispositivo, minimizando errores de configuración y facilitando la escalabilidad de la red.
+...
+* DNS
+El servicio DNS fue implementado para traducir nombres de dominio a direcciones IP, facilitando la navegación y el acceso a recursos internos y externos. El uso de DNS permite a los usuarios conectarse a otros dispositivos o servicios dentro de la red usando nombres de dominio en lugar de memorizar direcciones IP numéricas.
+...
+* NAT
+El servicio NAT se utilizó para permitir que los dispositivos de la red privada pudieran acceder a recursos externos en Internet. NAT traduce las direcciones IP privadas de la red interna a una única dirección IP pública, facilitando la comunicación con el exterior y, al mismo tiempo, proporcionando una capa adicional de seguridad al ocultar las direcciones internas de la red.
+...
+* PAT
+Ademas se configuró PAT para permitir que múltiples dispositivos dentro de la red compartan una única dirección IP pública, diferenciando las conexiones a través de números de puerto. PAT es crucial en redes SOHO, donde se tiene acceso limitado a direcciones IP públicas.
+...
 
 # Desafios y Soluciones
 
