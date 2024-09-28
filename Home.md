@@ -31,7 +31,7 @@ Este documento detalla el proceso de desarrollo de la solución, que incluye la 
 * Cableado Estructurado
 
 * Dispositivos finales:
-* * 1 Tablet
+** 1 Tablet
 * * 1 Smartphone
 * * 1 Laptop
 * * 4 PCs
