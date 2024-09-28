@@ -22,18 +22,20 @@ Este documento detalla el proceso de desarrollo de la solución, que incluye la 
 * Analizar los resultados obtenidos de la simulación para identificar posibles mejoras en el rendimiento de la red y ajustar la configuración según los requerimientos específicos del proyecto.
 
 # Miembros del equipo
+* Juan David Cetina Gómez
+* Mateo de Jesús Vanegas Correa
+* Sebastián Sánchez Sandoval
+# Configuracion de Red
+## Descripcion de los dispositivos
+## Configuración de los Dispositivos y las Redes
+## Direcciones IP:
+## Configuraciones clave
 
-# -Configuracion de Red-
-# Descripcion de los dispositivos
-# Configuración de los Dispositivos y las Redes
-# Direcciones IP:
-# Configuraciones clave
+## Topologias de Red
 
-# Topologias de Red
+### Arquitecturas y Servicios
 
-# Arquitecturas y Servicios
-
-# -Desafios y Soluciones-
+# Desafios y Soluciones
 
 # Problemas encontrados
 # Soluciones implementadas
