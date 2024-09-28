@@ -28,20 +28,20 @@ Este documento detalla el proceso de desarrollo de la solución, que incluye la 
 # Configuracion de Red
 ## Descripcion de los dispositivos
 
-* Cableado Estructurado
+### Cableado Estructurado
 
-* Dispositivos finales:
-** 1 Tablet
-* * 1 Smartphone
-* * 1 Laptop
-* * 4 PCs
-* * 2 Printers
+### Dispositivos finales:
+* 1 Tablet
+* 1 Smartphone
+* 1 Laptop
+* 4 PCs
+* 2 Printers
 
-* Dispositivos de red:
-* * 1 WLC
-* * 1 Light Weight Acess Point
-* * 5 Switches
-* * 4 Routers
+### Dispositivos de red:
+* 1 WLC
+* 1 Light Weight Acess Point
+* 5 Switches
+* 4 Routers
 * * 3 Servidores
 
 ## Configuración de los Dispositivos y las Redes
