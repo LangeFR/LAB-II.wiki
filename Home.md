@@ -29,6 +29,8 @@ Este documento detalla el proceso de desarrollo de la solución, que incluye la 
 ## Descripcion de los dispositivos
 ## Configuración de los Dispositivos y las Redes
 ## Direcciones IP:
+![image](https://github.com/user-attachments/assets/ca87c58c-cc90-4e12-8877-ffd0c56e7562)
+
 ## Configuraciones clave
 
 ## Topologias de Red
