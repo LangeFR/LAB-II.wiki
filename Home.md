@@ -42,7 +42,7 @@ Este documento detalla el proceso de desarrollo de la solución, que incluye la 
 * 1 Light Weight Acess Point
 * 5 Switches
 * 4 Routers
-* * 3 Servidores
+* 3 Servidores
 
 ## Configuración de los Dispositivos y las Redes
 ## Direcciones IP:
