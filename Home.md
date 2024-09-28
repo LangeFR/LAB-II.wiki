@@ -27,6 +27,23 @@ Este documento detalla el proceso de desarrollo de la solución, que incluye la 
 * Sebastián Sánchez Sandoval
 # Configuracion de Red
 ## Descripcion de los dispositivos
+
+Cableado Estructurado
+
+Dispositivos finales:
+1 Tablet
+1 Smartphone
+1 Laptop
+4 PCs
+2 Printers
+
+Dispositivos de red:
+1 WLC
+1 Light Weight Acess Point
+5 Switches
+4 Routers
+3 Servidores
+
 ## Configuración de los Dispositivos y las Redes
 ## Direcciones IP:
 ![image](https://github.com/user-attachments/assets/ca87c58c-cc90-4e12-8877-ffd0c56e7562)
