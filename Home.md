@@ -107,11 +107,7 @@ IMAGEN FINAL ARCHIVO.................
 ![image](https://github.com/user-attachments/assets/498d9fee-c6a4-4a67-bb4c-2444cc298bfd)
 
 
-6. Cree y configure las VLANs de acuerdo con el procedimiento desarrollado en clase y según la tabla de subneteo construido.
-
-........................
-
-7. Verifique que se hayan creado y configurado correctamente las VLANs. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada.
+6.y 7. Verifique que se hayan creado y configurado correctamente las VLANs. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada.
 
 `Switch> show vlan brief`
 
@@ -120,19 +116,23 @@ IMAGEN FINAL ARCHIVO.................
 8. Verifique que haya conectividad entre las PCs y dispositivos móviles pertenecientes a la misma VLAN.
 * ¿Qué comandos TCP/IP debe utilizar?
 
-Comando: ping [dispositivo/puerta]
+`PC: ping [dispositivo/puerta]`
+
+Ping ejectuado en el PC1 llamando al PC2
+
+![image](https://github.com/user-attachments/assets/7ce78936-2d75-401f-987c-4931f6ee4658)
 
 * ¿Los PCs y dispositivos móviles tienen conectividad con su puerta de enlace? ¿Por qué?
 
 Los PCs y dispositivos móviles tienen conectividad con su puerta de enlace porque la configuración correcta del enrutamiento inter-VLAN y las direcciones IP asignadas permiten que el tráfico local se dirija a la puerta de enlace, que actúa como intermediaria entre diferentes redes o subredes.
 
-IMAGEN: ............
-
 * ¿Existe conectividad entre PCs pertenecientes a VLAN distintas? ¿Por qué?
 
 Sí, existe conectividad entre PCs pertenecientes a VLANs distintas porque el enrutamiento inter-VLAN está correctamente configurado, lo que permite que los dispositivos de diferentes VLANs se comuniquen a través del router
 
-IMAGEN: ............
+Ping ejectuado en el PC1 llamando al Server-PT
+
+![image](https://github.com/user-attachments/assets/1c7835cd-cc98-4b6e-8d83-a926e65084cc)
 
 9. Si en el punto 8 encuentra problema(s) de conectividad, proponga y configure una solución al problema(s) identificado(s). Realice nuevamente las pruebas de conectividad para verificar su configuración. Capture la verificación realizada.
 
@@ -142,7 +142,10 @@ IMAGEN: ............
 
 * ¿Qué comando CISCO debe utilizar?
 
-Comando: show spanning-tree (Desde el switch)
+`Switch> show spanning-tree`
+
+![image](https://github.com/user-attachments/assets/757f5976-4e9f-413c-81bb-33b136a5b86f)
+
 
 * ¿Cuál Switch fue asignado como puente raíz? ¿Por qué? 
 
