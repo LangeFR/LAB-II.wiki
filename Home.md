@@ -113,9 +113,9 @@ IMAGEN FINAL ARCHIVO.................
 
 7. Verifique que se hayan creado y configurado correctamente las VLANs. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada.
 
-Comando: show vlan brief
+`Switch> show vlan brief`
 
-Imagen: ............
+![image](https://github.com/user-attachments/assets/0f9e2cf4-58d0-4007-9a09-3bcfe19701d0)
 
 8. Verifique que haya conectividad entre las PCs y dispositivos móviles pertenecientes a la misma VLAN.
 * ¿Qué comandos TCP/IP debe utilizar?
