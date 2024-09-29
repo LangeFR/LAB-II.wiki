@@ -63,10 +63,43 @@ Ademas se configuró PAT para permitir que múltiples dispositivos dentro de la 
 # Procedimiento
 
 1. Desarrolle un esquema de direccionamiento IPv4 basado en los requerimientos de red
+
+![image](https://github.com/user-attachments/assets/ca87c58c-cc90-4e12-8877-ffd0c56e7562)
+
 2. Monte la topología de red propuesta (Figura 1) en el cableado estructurado de la Sala de Redes en CISCO
 Packet Tracer
+
+IMAGEN FINAL ARCHIVO
+
+
 3. Realice la configuración básica de los switches y router CISCO de acuerdo con el procedimiento o lista de
 pasos propuestos en las lecturas recomendadas.
+
+
+### Asignación dinámica y/o estática de direcciones IP:
+
+Asignación dinámica: Se utilizó el servicio DHCP para la asignación dinámica de direcciones IP dentro de la red interna. Esto se implementó en todos los dispositivos finales, como PCs, impresoras y otros dispositivos de usuario. La asignación dinámica permite que los dispositivos obtengan automáticamente una IP sin necesidad de configurarla manualmente, esto facilita la gestión en redes con un alto número de equipos.
+
+### Traduccion de Direcciones
+Traducción de direcciones dinámica (NAT): Para permitir que los dispositivos de la red interna accedan a Internet, se implementó NAT dinámico en el router de la red. El NAT dinámico traduce las direcciones IP privadas de la red interna a una dirección pública asignada al router, lo que permite la comunicación hacia redes externas.
+Traducción por puertos (PAT): Para maximizar el uso de la única dirección IP pública disponible, se configuró el servicio PAT (Port Address Translation). Este servicio permite que múltiples dispositivos internos compartan la misma dirección IP pública mediante la asignación de diferentes números de puerto para cada conexión saliente. Esto es esencial para redes SOHO donde se tiene un acceso limitado a direcciones IP públicas.
+
+### Terminales donde se deben configurar los servicios:
+
+Servidor DHCP: Este servicio se configuró en ................., que asigna direcciones dinámicas a todos los dispositivos finales de la red.
+NAT y PAT: Estos servicios fueron configurados en ..............., ya que este dispositivo es el encargado de gestionar la comunicación entre la red interna y la red externa (Internet).
+Servidor DNS: ..............
+
+
+
+
+
+
+
+
+
+
+
 4. Evalúe y configure los servicios de red requeridos para la asignación eficiente del esquema de
 direccionamiento desarrollado.
 5. Realice la asignación eficiente del esquema de direccionamiento desarrollado (tabla de
