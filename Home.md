@@ -168,8 +168,24 @@ No se requirio utilizar algun servicio adicional.             ???
 ----------------------------------------------
 # Desafios y Soluciones
 
-## Problemas encontrados
-## Soluciones implementadas
+* Configuración del Controlador de LAN Inalámbrica (WLC):
+
+Descripción: Se presentaron dificultades en la configuración del WLC, el cual no estaba asignado a una VLAN y su dirección IP no era accesible para las estaciones de trabajo.
+
+Resolución Propuesta: Se recomendó modificar la dirección IP del WLC para que correspondiera a una VLAN accesible, o bien asignarlo adecuadamente desde el switch.
+
+* Asignación de VLANs y Direcciones IP:
+
+Descripción: Hubo confusión respecto a la asignación de identificadores de VLAN y direcciones IP durante la configuración.
+
+Resolución Propuesta: Se aclaró que las direcciones IP estaban correctamente configuradas, y se revisaron las asignaciones para garantizar que cada dispositivo estuviera en la VLAN apropiada.
+
+* Configuración del Sistema de Nombres de Dominio (DNS):
+
+Descripción: Se identificó un problema con la configuración del sistema de nombres de dominio (DNS), lo que afectó negativamente la conectividad de la red.
+
+Resolución Propuesta: Se estableció la necesidad de implementar el DNS como una medida esencial para restaurar la funcionalidad de la red.
+
 # Conclusiones
 
 # Referencias
