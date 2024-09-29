@@ -157,9 +157,9 @@ Imagen: ..............
 
 11. Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R_SOHO. ¿Qué comando TCP/IP debe utilizar?
 
-Comando: telnet [Direccion IP]
+`Router# telnet [Direccion IP]`
 
-Imagen: ......................
+![image](https://github.com/user-attachments/assets/5bba5106-4044-4770-b7a4-57a01097f22d)
 
 12. Evalúe y configure el protocolo de enrutamiento en las interfaces de red que se requieran. Anexe la evidencias de configuración.
 
