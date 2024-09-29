@@ -92,22 +92,20 @@ IMAGEN FINAL ARCHIVO.................
 * NAT y PAT: Estos servicios fueron configurados en ..............., ya que este dispositivo es el encargado de gestionar la comunicación entre la red interna y la red externa (Internet).
 * Servidor DNS: ..............
 
-
-
-
-
 5. Realice la asignación eficiente del esquema de direccionamiento desarrollado (tabla de direccionamiento). Verifique que se haya asignado correctamente las direcciones IP a cada uno de las interfaces de red de nodos terminales e intermedios. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
 
 Comando: ......... TCP/IP show ip interface brief O ipconfig?
+
 Imagen: ..........
 
 6. Cree y configure las VLANs de acuerdo con el procedimiento desarrollado en clase y según la tabla de subneteo construido.
 
-
+........................
 
 7. Verifique que se hayan creado y configurado correctamente las VLANs. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada.
 
 Comando: show vlan brief
+
 Imagen: ............
 
 8. Verifique que haya conectividad entre las PCs y dispositivos móviles pertenecientes a la misma VLAN.
@@ -129,30 +127,43 @@ IMAGEN: ............
 
 9. Si en el punto 8 encuentra problema(s) de conectividad, proponga y configure una solución al problema(s) identificado(s). Realice nuevamente las pruebas de conectividad para verificar su configuración. Capture la verificación realizada.
 
+......................
+
+10. Verifique que el protocolo STP esté configurado.
+
+* ¿Qué comando CISCO debe utilizar?
+
+Comando: show spanning-tree (Desde el switch)
+
+* ¿Cuál Switch fue asignado como puente raíz? ¿Por qué? 
+
+.....................
+.....................
+
+Imagen: ..............
 
 
-10. Verifique que el protocolo STP esté configurado. ¿Qué comando CISCO debe utilizar? ¿Cuál Switch fue asignado como puente raíz? ¿Por qué? Capture la verificación realizada.
+11. Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R_SOHO. ¿Qué comando TCP/IP debe utilizar?
 
+Comando: telnet [Direccion IP]
 
-
-11. Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R_SOHO. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
-
-
+Imagen: ......................
 
 12. Evalúe y configure el protocolo de enrutamiento en las interfaces de red que se requieran. Anexe la evidencias de configuración.
 
-
+..............................
 
 13. Todos los usuarios de la red SOHO deben tener acceso a la página web personalizada alojada en el Servidor Web. Las conexiones HTTP se deben realizar desde el puerto 80 y el nombre de dominio será gestionado por el servidor DNS. Este nombre debe tener el siguiente formato: Iniciales_nombres_estudiantes.net (e.g., jmalk.net). Valide que todos los usuarios accedan a la página web. Capture la validación realizada.
 
-
+Imagen: ......................
 
 14. Si requiere algún servicio adicional para el funcionamiento correcto de la red SOHO, presente y justifique el servicio requerido. 
 
-
+No se requirio utilizar algun servicio adicional.             ???
 
 15. Documente las configuraciones de los routers y switches en un archivo .txt (Hint. Exportar show runningconfig).
 
+.......................
 
 ----------------------------------------------
 # Desafios y Soluciones
