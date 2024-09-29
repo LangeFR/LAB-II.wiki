@@ -94,9 +94,18 @@ IMAGEN FINAL ARCHIVO.................
 
 5. Realice la asignación eficiente del esquema de direccionamiento desarrollado (tabla de direccionamiento). Verifique que se haya asignado correctamente las direcciones IP a cada uno de las interfaces de red de nodos terminales e intermedios. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
 
-Comando: ......... TCP/IP show ip interface brief O ipconfig?
+**Nodos Terminales: **
 
-Imagen: ..........
+`PC: ip config`
+
+![image](https://github.com/user-attachments/assets/f72189a7-b851-4a0a-9c26-5bade7a7ce09)
+
+**Nodos Intermedios:**
+
+`Router> show ip interface brief`
+
+![image](https://github.com/user-attachments/assets/498d9fee-c6a4-4a67-bb4c-2444cc298bfd)
+
 
 6. Cree y configure las VLANs de acuerdo con el procedimiento desarrollado en clase y según la tabla de subneteo construido.
 
