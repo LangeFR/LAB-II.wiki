@@ -69,8 +69,8 @@ Ademas se configuró PAT para permitir que múltiples dispositivos dentro de la 
 # Desafios y Soluciones
 
 # Problemas encontrados
-# Soluciones implementadas
-# Conclusiones
+## Soluciones implementadas
+## Conclusiones
 
 # Referencias
 
