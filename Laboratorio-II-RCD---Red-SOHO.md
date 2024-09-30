@@ -205,6 +205,14 @@ Resolución Propuesta: Se estableció la necesidad de implementar el DNS como un
 
 # Conclusiones
 
+La implementación de la red SOHO permitió reforzar conocimientos clave sobre la configuración y gestión de redes locales, así como su interconexión con redes externas. Se lograron configurar de manera exitosa servicios esenciales como DHCP, DNS y HTTP, fundamentales para la correcta operación de la red. En particular, la implementación de DHCP facilitó significativamente la asignación y administración automática de direcciones IP, optimizando la gestión de los dispositivos conectados.
+
+Asimismo, se integraron múltiples tecnologías de manera efectiva, destacando la utilización de enrutamiento dinámico mediante distintos protocolos. Esto permitió asegurar una comunicación eficiente entre diferentes segmentos de la red, favoreciendo la escalabilidad y robustez de la infraestructura.
+
+Además, se estableció con éxito la conexión de la red de área local (LAN) con Internet dentro de un entorno empresarial, logrando una integración fluida. Entre los principales desafíos abordados se encuentra la configuración y gestión de controladores inalámbricos (WLC), aspecto clave para el despliegue de la red.
+
+Por último, se realizó una configuración adecuada de VLANs para segmentar el tráfico de la red, lo que, en conjunto con los servicios DHCP, DNS y HTTP, resultó en una red funcional y optimizada para facilitar la comunicación y colaboración entre los dispositivos conectados.
+
 # Referencias
 
 [1] Juan Manuel Aranda Lopez King, "Basic configuration. Slides". Available: https://www.onenote.com/ [Accessed: 1-Sep-2024]
