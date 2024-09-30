@@ -47,10 +47,12 @@ Este documento detalla el proceso de desarrollo de la solución, que incluye la 
 ### Arquitecturas y Servicios
 * DHCP
 El servicio DHCP fue implementado para asignar automáticamente direcciones IP a los dispositivos de la red interna. Esta configuración permitió simplificar la administración de la red al evitar la asignación manual de direcciones IP a cada dispositivo, minimizando errores de configuración y facilitando la escalabilidad de la red.
-...
+![image](https://github.com/user-attachments/assets/a3168f48-0825-4b2b-ad4e-4c9808899428)
+
 * DNS
 El servicio DNS fue implementado para traducir nombres de dominio a direcciones IP, facilitando la navegación y el acceso a recursos internos y externos. El uso de DNS permite a los usuarios conectarse a otros dispositivos o servicios dentro de la red usando nombres de dominio en lugar de memorizar direcciones IP numéricas.
-...
+![image](https://github.com/user-attachments/assets/ea6be217-f23e-40ad-8260-a78cb9c2c51d)
+
 * NAT
 El servicio NAT se utilizó para permitir que los dispositivos de la red privada pudieran acceder a recursos externos en Internet. NAT traduce las direcciones IP privadas de la red interna a una única dirección IP pública, facilitando la comunicación con el exterior y, al mismo tiempo, proporcionando una capa adicional de seguridad al ocultar las direcciones internas de la red.
 
@@ -157,9 +159,13 @@ Imagen: ..............
 
 ..............................
 
-13. Todos los usuarios de la red SOHO deben tener acceso a la página web personalizada alojada en el Servidor Web. Las conexiones HTTP se deben realizar desde el puerto 80 y el nombre de dominio será gestionado por el servidor DNS. Este nombre debe tener el siguiente formato: Iniciales_nombres_estudiantes.net (e.g., jmalk.net). Valide que todos los usuarios accedan a la página web. Capture la validación realizada.
+13. Todos los usuarios de la red SOHO deben tener acceso a la página web personalizada alojada en el Servidor Web. 
 
-Imagen: ......................
+Se realizó la configuración del servidor DNS, configurando la página web personalizada con la URL www.jms.net, el acceso desde los PC's de las diferntes VLAN's requeria el enrutamiento de los routers INTERNET, enrutamiento que a pesar de ser intentado no se logró realizar, por lo que en vista de este problema, se adjuntan las evidencias de la configuración de la página web personalizada junto al código HTML utilizado en el servidor y su resultado previsto en la web.
+
+![image](https://github.com/user-attachments/assets/3f26c8c2-5d28-4c03-9f4b-a8c465a6718f)
+![image](https://github.com/user-attachments/assets/63f6da10-7c20-4960-86e1-79be75ce73a6)
+![image](https://github.com/user-attachments/assets/0e544281-f0c2-4452-9505-bb53a24fb427)
 
 14. Si requiere algún servicio adicional para el funcionamiento correcto de la red SOHO, presente y justifique el servicio requerido. 
 
