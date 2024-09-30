@@ -169,9 +169,9 @@ No se requirio utilizar algun servicio adicional.
 
 [SW1.txt](https://github.com/user-attachments/files/17183267/SW1.txt)
 
-[router4.txt](https://github.com/user-attachments/files/17183270/router4.txt)
+[Router 4.txt](https://github.com/user-attachments/files/17183270/router4.txt)
 
-SW3.txt](https://github.com/user-attachments/files/17183271/SW3.txt)
+[SW3.txt](https://github.com/user-attachments/files/17183271/SW3.txt)
 
 [SW2.txt](https://github.com/user-attachments/files/17183272/SW2.txt)
 
