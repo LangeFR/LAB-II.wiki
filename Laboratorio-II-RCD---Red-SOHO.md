@@ -157,7 +157,7 @@ Imagen: ..............
 
 12. Evalúe y configure el protocolo de enrutamiento en las interfaces de red que se requieran. Anexe la evidencias de configuración.
 
-..............................
+![image](https://github.com/user-attachments/assets/7697b0a0-0b8f-4d25-ae94-40c545c8191f)
 
 13. Todos los usuarios de la red SOHO deben tener acceso a la página web personalizada alojada en el Servidor Web. 
 
