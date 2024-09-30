@@ -66,14 +66,10 @@ Ademas se configuró PAT para permitir que múltiples dispositivos dentro de la 
 
 2. Monte la topología de red propuesta (Figura 1) en el cableado estructurado de la Sala de Redes en CISCO Packet Tracer
 
-IMAGEN FINAL ARCHIVO.................
+![image](https://github.com/user-attachments/assets/6d84645a-3ecb-4e6b-8ced-79dfa70d25df)
 
 
-3. Realice la configuración básica de los switches y router CISCO de acuerdo con el procedimiento o lista de pasos propuestos en las lecturas recomendadas.
-
-....................
-
-4. Evalúe y configure los servicios de red requeridos para la asignación eficiente del esquema de direccionamiento desarrollado.
+3. y 4. Evalúe y configure los servicios de red requeridos para la asignación eficiente del esquema de direccionamiento desarrollado.
 
 **Asignación dinámica y/o estática de direcciones IP:**
 
@@ -86,9 +82,9 @@ IMAGEN FINAL ARCHIVO.................
 
 **Terminales donde se deben configurar los servicios:**
 
-* Servidor DHCP: Este servicio se configuró en ................., que asigna direcciones dinámicas a todos los dispositivos finales de la red.
+* Servidor DHCP: Este servicio se configuró en el servidor DCHP de la red SOHO, que asigna direcciones dinámicas a todos los dispositivos finales de la red.
 * NAT y PAT: Estos servicios fueron configurados en ..............., ya que este dispositivo es el encargado de gestionar la comunicación entre la red interna y la red externa (Internet).
-* Servidor DNS: ..............
+* Servidor DNS: Este servicio se configuro 
 
 5. Realice la asignación eficiente del esquema de direccionamiento desarrollado (tabla de direccionamiento). Verifique que se haya asignado correctamente las direcciones IP a cada uno de las interfaces de red de nodos terminales e intermedios. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
 
