@@ -1,5 +1,3 @@
-Laboratorio II RCD / Red SOHO
-
 # Miembros del equipo
 * Juan David Cetina Gómez
 * Mateo de Jesús Vanegas Correa
