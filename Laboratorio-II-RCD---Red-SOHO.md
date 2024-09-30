@@ -53,9 +53,8 @@ El servicio DNS fue implementado para traducir nombres de dominio a direcciones 
 ...
 * NAT
 El servicio NAT se utilizó para permitir que los dispositivos de la red privada pudieran acceder a recursos externos en Internet. NAT traduce las direcciones IP privadas de la red interna a una única dirección IP pública, facilitando la comunicación con el exterior y, al mismo tiempo, proporcionando una capa adicional de seguridad al ocultar las direcciones internas de la red.
-...
-* PAT
-Ademas se configuró PAT para permitir que múltiples dispositivos dentro de la red compartan una única dirección IP pública, diferenciando las conexiones a través de números de puerto. PAT es crucial en redes SOHO, donde se tiene acceso limitado a direcciones IP públicas.
+
+El tipo de NAT que se configuró fue PAT para permitir que múltiples dispositivos dentro de la red compartan una única dirección IP pública, diferenciando las conexiones a través de números de puerto. PAT es crucial en redes SOHO, donde se tiene acceso limitado a direcciones IP públicas.
 ...
 
 # Procedimiento
@@ -75,16 +74,15 @@ Ademas se configuró PAT para permitir que múltiples dispositivos dentro de la 
 
 * Asignación dinámica: Se utilizó el servicio DHCP para la asignación dinámica de direcciones IP dentro de la red interna. Esto se implementó en todos los dispositivos finales, como PCs, impresoras y otros dispositivos de usuario. La asignación dinámica permite que los dispositivos obtengan automáticamente una IP sin necesidad de configurarla manualmente, esto facilita la gestión en redes con un alto número de equipos.
 
-**Traduccion de Direcciones:**
+**Traducción de Direcciones:**
 
-* Traducción de direcciones dinámica (NAT): Para permitir que los dispositivos de la red interna accedan a Internet, se implementó NAT dinámico en el router de la red. El NAT dinámico traduce las direcciones IP privadas de la red interna a una dirección pública asignada al router, lo que permite la comunicación hacia redes externas.
-* Traducción por puertos (PAT): Para maximizar el uso de la única dirección IP pública disponible, se configuró el servicio PAT (Port Address Translation). Este servicio permite que múltiples dispositivos internos compartan la misma dirección IP pública mediante la asignación de diferentes números de puerto para cada conexión saliente. Esto es esencial para redes SOHO donde se tiene un acceso limitado a direcciones IP públicas.
+*Traducción por puertos (PAT): Para maximizar el uso de la única dirección IP pública disponible, se configuró el servicio PAT (Port Address Translation), que es un tipo específico de NAT. PAT permite que múltiples dispositivos internos compartan la misma dirección IP pública mediante la asignación de diferentes números de puerto para cada conexión saliente. Este método es esencial para redes SOHO donde el acceso a direcciones IP públicas es limitado.
 
 **Terminales donde se deben configurar los servicios:**
 
 * Servidor DHCP: Este servicio se configuró en el servidor DCHP de la red SOHO, que asigna direcciones dinámicas a todos los dispositivos finales de la red.
-* NAT y PAT: Estos servicios fueron configurados en ..............., ya que este dispositivo es el encargado de gestionar la comunicación entre la red interna y la red externa (Internet).
-* Servidor DNS: Este servicio se configuro 
+* PAT: Este servicio fue configurado en el router principal de la red SOHO (R_SOHO) ya que este dispositivo es el encargado de gestionar la comunicación entre la red interna y la red externa (Internet).
+* Servidor DNS: Este servicio se configuró en el extremo opuesto, donde se almacena la información sobre los servidores que deben utilizar el protocolo y las direcciones IP correspondientes. El servidor DNS es responsable de resolver nombres de dominio a direcciones IP, facilitando así la comunicación entre dispositivos en la red
 
 5. Realice la asignación eficiente del esquema de direccionamiento desarrollado (tabla de direccionamiento). Verifique que se haya asignado correctamente las direcciones IP a cada uno de las interfaces de red de nodos terminales e intermedios. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
 
@@ -112,7 +110,7 @@ Ademas se configuró PAT para permitir que múltiples dispositivos dentro de la 
 
 `PC: ping [dispositivo/puerta]`
 
-Ping ejectuado en el PC1 llamando al PC2
+Ping ejectuado en el PC1 llamando al PC3
 
 ![image](https://github.com/user-attachments/assets/7ce78936-2d75-401f-987c-4931f6ee4658)
 
@@ -130,7 +128,7 @@ Ping ejectuado en el PC1 llamando al Server-PT
 
 9. Si en el punto 8 encuentra problema(s) de conectividad, proponga y configure una solución al problema(s) identificado(s). Realice nuevamente las pruebas de conectividad para verificar su configuración. Capture la verificación realizada.
 
-......................
+No se encontraron problemas al establecer la conectividad entre las diferentes VLANs, gracias a que los puertos de los routers estaban configurados como truncados, lo que permite el paso de todas las VLANs. Además, el router tenía registrada la información de todas estas VLANs, lo que facilitó la comunicación entre ellas.
 
 10. Verifique que el protocolo STP esté configurado.
 
@@ -165,7 +163,7 @@ Imagen: ......................
 
 14. Si requiere algún servicio adicional para el funcionamiento correcto de la red SOHO, presente y justifique el servicio requerido. 
 
-No se requirio utilizar algun servicio adicional.             ???
+No se requirio utilizar algun servicio adicional.
 
 15. Documente las configuraciones de los routers y switches en un archivo .txt (Hint. Exportar show runningconfig).
 
@@ -195,15 +193,4 @@ Resolución Propuesta: Se estableció la necesidad de implementar el DNS como un
 # Conclusiones
 
 # Referencias
-
-[1] Juan Manuel Aranda Lopez King, "Basic configuration. Slides". Available: https://www.onenote.com/ [Accessed: 1-Sep-2024]
-
-[2] Cisco Networking Academy, "Networking Courses," [Online]. Available: https://www.netacad.com/courses/networking. [Accessed: 1-Sep-2024].
-
-[3] eclassvirtual, "Wireless LAN Controller y Lightweight Access Point," YouTube, 11-Aug-2019. [Online]. Available: https://www.youtube.com/watch?v=RQeCZtRqhT0&t=333s&ab_channel=eclassvirtual. [Accessed: 27-Sep-2024].
-
-[4] El Profe García, "WEB & DNS Servidor con Cisco- Packet Tracer," YouTube, 30-Jan-2013. [Online]. Available: https://www.youtube.com/watch?v=JTAvQQ5PPmk&t=182s&ab_channel=ElprofeGarc%C3%ADa. [Accessed: 24-Sep-2024].
-
-[5] Wicca Genesis, "Configuración de una red con múltiples VLAN y servicio DHCP en un mismo servidor - Packet Tracer," YouTube, 15-Mar-2021. [Online]. Available: https://www.youtube.com/watch?v=Ekr0vXDnlrM&list=LL&index=8&ab_channel=WiccaGenesis. [Accessed: 25-Sep-2024].
-
 
