@@ -196,3 +196,14 @@ Resolución Propuesta: Se estableció la necesidad de implementar el DNS como un
 
 # Referencias
 
+[1] Juan Manuel Aranda Lopez King, "Basic configuration. Slides". Available: https://www.onenote.com/ [Accessed: 1-Sep-2024]
+
+[2] Cisco Networking Academy, "Networking Courses," [Online]. Available: https://www.netacad.com/courses/networking. [Accessed: 1-Sep-2024].
+
+[3] eclassvirtual, "Wireless LAN Controller y Lightweight Access Point," YouTube, 11-Aug-2019. [Online]. Available: https://www.youtube.com/watch?v=RQeCZtRqhT0&t=333s&ab_channel=eclassvirtual. [Accessed: 27-Sep-2024].
+
+[4] El Profe García, "WEB & DNS Servidor con Cisco- Packet Tracer," YouTube, 30-Jan-2013. [Online]. Available: https://www.youtube.com/watch?v=JTAvQQ5PPmk&t=182s&ab_channel=ElprofeGarc%C3%ADa. [Accessed: 24-Sep-2024].
+
+[5] Wicca Genesis, "Configuración de una red con múltiples VLAN y servicio DHCP en un mismo servidor - Packet Tracer," YouTube, 15-Mar-2021. [Online]. Available: https://www.youtube.com/watch?v=Ekr0vXDnlrM&list=LL&index=8&ab_channel=WiccaGenesis. [Accessed: 25-Sep-2024].
+
+
