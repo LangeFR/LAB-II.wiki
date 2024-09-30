@@ -143,10 +143,9 @@ No se encontraron problemas al establecer la conectividad entre las diferentes V
 
 * ¿Cuál Switch fue asignado como puente raíz? ¿Por qué? 
 
-.....................
-.....................
+![image](https://github.com/user-attachments/assets/26fe6953-0c03-46cf-89a8-cb1412c4e8ae)
 
-Imagen: ..............
+El switch 2 fue escogido como puente raiz, este fue el seleccionado por tener la menor direccion MAC
 
 
 11. Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R_SOHO. ¿Qué comando TCP/IP debe utilizar?
